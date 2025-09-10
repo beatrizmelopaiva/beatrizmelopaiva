@@ -1,6 +1,4 @@
-<p align="center">
-  <img src="https://raw.githubusercontent.com/halfj/halfj/output/snake.svg" alt="Animação da cobrinha de contribuições do GitHub">
-</p>
+
 
 <p align="right">
   <img src="https://komarev.com/ghpvc/?username=beatrizmelopaiva&label=Profile%20views&color=blueviolet&style=flat-square" alt="Contador de visualizações do perfil" />
